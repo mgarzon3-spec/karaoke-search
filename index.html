@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karaoke Search</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <main>
+    <svg class="logo" viewBox="0 0 300 110" aria-hidden="true">
+      <defs>
+        <linearGradient id="neon">
+          <stop stop-color="#dc83ff"/>
+          <stop offset=".5" stop-color="#a68aff"/>
+          <stop offset="1" stop-color="#65caff"/>
+        </linearGradient>
+        <path id="bars" d="M8 55v1m10-6v10m10-15v20m10-12v4m10-21v38m10-27v16m10-34v52m10-39v26m10-18v10m10-7v4"/>
+      </defs>
+      <g fill="none" stroke-linecap="round" stroke-width="5">
+        <use href="#bars" stroke="#c778ff"/>
+        <use href="#bars" transform="translate(300) scale(-1 1)" stroke="#68baff"/>
+        <g transform="rotate(32 150 55)" stroke="url(#neon)" stroke-width="6">
+          <rect x="131" y="9" width="38" height="59" rx="19"/>
+          <path d="M119 44v5a31 31 0 0 0 62 0v-5M150 80v17m-14 0h28"/>
+          <path d="M132 31h9m-9 12h9m18-12h9m-9 12h9"/>
+        </g>
+      </g>
+    </svg>
+    <h1>Karaoke <span>Search</span></h1>
+    <p>Encuentra tu próxima canción para cantar en YouTube.</p>
+    <form role="search">
+      <div class="field">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10" cy="10" r="7.5"/>
+          <path d="m16 16 6 6"/>
+        </svg>
+        <input aria-label="Canción o artista" placeholder="Canción o artista" enterkeyhint="search" required>
+        <button type="button" aria-label="Limpiar búsqueda" title="Limpiar búsqueda" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg>
+        </button>
+      </div>
+      <button type="submit">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">
+          <path fill-rule="evenodd" d="M5 4Q1 4 1 8v8q0 4 4 4h14q4 0 4-4V8q0-4-4-4ZM10 8v8l6-4Z"/>
+        </svg>
+        Buscar karaoke
+      </button>
+    </form>
+    <small>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M14 3h7v7m0-7L10 14M10 4H5q-2 0-2 2v13q0 2 2 2h13q2 0 2-2v-5"/>
+      </svg>
+      Los resultados se abrirán en una nueva pestaña
+    </small>
+  </main>
+  <svg class="waves" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+    <g stroke="url(#neon)" fill="none"></g>
+  </svg>
+</body>
+</html>
